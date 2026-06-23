@@ -1,5 +1,7 @@
 Api_key = '25891d465b365d5c39e3fa4cbf2d82d9';
 Api_url = 'https://api.openweathermap.org/data/2.5/weather?q=';
+const search_bar = document.getElementById('search-bar')
+const search_icon = document.getElementById('search-icon')
 async function weatherData(city){
      const response = await fetch(Api_url + city + "&units=metric" + `&appid=${Api_key}`)
      const data = await response.json()
@@ -37,7 +39,9 @@ async function weatherData(city){
     
 
 }
+search_icon.addEventListener('click',()=>{
+    weatherData(search_bar.value)
+})
 
-weatherData('London')
 
 
