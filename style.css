@@ -1,0 +1,55 @@
+.main{
+    background: linear-gradient(150deg,#4CC5AC,#45557d);
+    width: 300px;
+    height: 65vh;
+    margin: auto;
+    border-radius: 10px;
+    padding: 5px;
+    margin-top: 20px;
+}
+#search-bar{
+    width: 200px;
+    height: 37px;
+    border-radius: 20px;
+    border-width: 0px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+
+#search-icon{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border-width: 0px;
+
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    margin: 15px;
+    margin-left: 25px;
+}
+#search-img{
+    width: 20px;
+    margin: auto;
+    margin-top: 5px;
+}
+section{
+    text-align: center;
+}
+#image{
+    width: 150px;
+}
+
+.par{
+    font-size: 30px;
+    color: white;
+    font-weight: 500;
+    margin: 18px;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
