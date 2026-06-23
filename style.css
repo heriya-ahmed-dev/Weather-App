@@ -1,3 +1,10 @@
+body{
+    background: radial-gradient(circle,rgb(39, 39, 126),rgb(184, 172, 172),rgb(158, 113, 158));
+}
+
+
+
+
 .main{
     background: linear-gradient(150deg,#4CC5AC,#45557d);
     width: 360px;
@@ -24,6 +31,10 @@
     border-radius: 50%;
     border-width: 0px;
 
+}
+#search-icon:hover{
+    background-color: #32c750;
+    transform: scale(1.02);
 }
 
 header{

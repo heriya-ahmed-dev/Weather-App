@@ -6,13 +6,17 @@ async function weatherData(city){
      const response = await fetch(Api_url + city + "&units=metric" + `&appid=${Api_key}`)
      const data = await response.json()
     //  console.log(data)
-
+     
      let weather_img = document.getElementById('image')
 
      document.getElementById('place').innerHTML = data.name;
      document.getElementById('temp').innerHTML = "Temp: "+data.main.temp + " °C" ;
-     document.getElementById('humid').innerHTML= "Humididty "+ data.main.humidity + " %";
+     document.getElementById('humid').innerHTML= "Humidity "+ data.main.humidity + " %";
      document.getElementById('wind').innerHTML = "Wind "+ data.wind.speed + "km/h";
+     if(data.cod !== 200){
+        alert('Please inter correct Country name')
+        return
+     }
 
     if(data.weather[0].main == 'Clouds'){
         weather_img.src ='./Image/clouds.png';
@@ -33,9 +37,7 @@ async function weatherData(city){
     else if(data.weather[0].main == 'Mist'){
         weather_img.src="./Image/mist.png"
     }
-    else{
-        alert('Please inter correct Country name')
-    }
+
     
 
 }
